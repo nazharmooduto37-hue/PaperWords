@@ -25,3 +25,7 @@ Windows 下安装 JDK 21、Android SDK Platform 35 和 Build Tools 34.0.0、35.0
 ```
 
 生成的 APK 位于 build\PaperWords.apk。首次构建生成独立签名，请妥善保管 signing.p12 和 key.txt，勿上传。自行构建的版本不能直接覆盖 Releases 版。内置发音由 Microsoft Zira 合成，供个人练习。
+
+## 开源许可
+
+项目原创源代码及文档采用 [MIT 许可证](LICENSE)。内置音频由 Microsoft Zira 合成，不在上述源码授权范围内。再分发音频前请确认适用的语音授权，或换用自己有权使用的录音。DeepSeek 服务适用其自身条款。
