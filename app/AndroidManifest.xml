@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.paperwords.listen" android:versionCode="2" android:versionName="1.1">
+<uses-sdk android:minSdkVersion="23" android:targetSdkVersion="35"/>
+<uses-permission android:name="android.permission.INTERNET"/><queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>
+<application android:theme="@android:style/Theme.Material.Light.NoActionBar" android:label="听写本" android:icon="@drawable/icon" android:allowBackup="false" android:resizeableActivity="true">
+<provider android:name=".Main$CameraFile" android:authorities="cn.paperwords.listen.capture" android:exported="false" android:grantUriPermissions="true"/><activity android:name=".Main" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden" android:exported="true">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+</activity></application></manifest>
